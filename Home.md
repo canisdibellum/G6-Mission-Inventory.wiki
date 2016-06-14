@@ -3,18 +3,19 @@ Inventory Program for G6, GLTD made in Autohotkey with Attachment to FoxIt PDF R
 
 Version: 1.0.0.0
 
-ScanGUI Auto-Change Data:
-	L-<Location>
-	I-<Item>-<Model>
-	IL-<Location Type>-<Name/Label>
+ScanGUI Auto-Change Data:  
+	L-<Location>  
+	I-<Item>-<Model>  
+	IL-<Location Type>-<Name/Label>  
 
 
-Archived Filename Explanation:
+Archived Filename Explanation:  
+
 	Archived filenames look like this:
 	Inventory.20160603.234505.Startup.csv
 	Inventory.20160603.234506.Changed.csv
 	
-	Heres what it means:
+	Here's what it means:
 	The numbers are a time stamp that is exactly when backup was made, it breaks down as below
 	
 	Inventory.	2016	06	03.	23	45	05	
